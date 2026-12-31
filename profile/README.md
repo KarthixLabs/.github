@@ -6,18 +6,17 @@
   <a href="https://github.com/KarthixLabs/kx-auth"><img src="https://raw.githubusercontent.com/KarthixLabs/.github/main/profile/kx-auth.svg" width="380" alt="KX Auth. One ID for every KarthiX Labs app."></a>
   <a href="https://kx-mapla.vercel.app"><img src="https://raw.githubusercontent.com/KarthixLabs/.github/main/profile/kx-mapla.svg" width="380" alt="KX Mapla. An AI friend that chats, makes things and gets work done."></a>
   <a href="https://ai-pigeon.web.app"><img src="https://raw.githubusercontent.com/KarthixLabs/.github/main/profile/pigeon.svg" width="380" alt="PIGEON. A chat app with an AI assistant built in."></a>
-  <img src="https://raw.githubusercontent.com/KarthixLabs/.github/main/profile/krix-os.svg" width="380" alt="KriX OS. A desktop system for PCs with AI in every part.">
+  <a href="https://github.com/KarthixLabs/krix-os"><img src="https://raw.githubusercontent.com/KarthixLabs/.github/main/profile/krix-os.svg" width="380" alt="KriX OS. A desktop system for PCs with AI in every part."></a>
   <img src="https://raw.githubusercontent.com/KarthixLabs/.github/main/profile/baasha.svg" width="380" alt="Baasha. An open-world story game that runs in the browser.">
   <a href="https://kx-auth-two.vercel.app/sign-up"><img src="https://raw.githubusercontent.com/KarthixLabs/.github/main/profile/create.svg" width="380" alt="Create your KX ID. One free account for our apps."></a>
 </p>
 
 | Try it today, in beta | On the way |
 |---|---|
-| [KX Auth](https://kx-auth-two.vercel.app), [KX Mapla](https://kx-mapla.vercel.app), [PIGEON](https://ai-pigeon.web.app) | KriX OS, coming soon. Baasha, in the making. Websites for KarthiX Labs and KriX OS |
+| [KX Auth](https://kx-auth-two.vercel.app), [KX Mapla](https://kx-mapla.vercel.app), [PIGEON](https://ai-pigeon.web.app) | [KriX OS](https://github.com/KarthixLabs/krix-os), coming soon. Baasha, in the making. Websites for KarthiX Labs and KriX OS |
 
 <!--
 When these are online, link them:
-KarthixLabs/krix-os      around the picture krix-os.svg, and "KriX OS" in the table
 kx-labs.web.app          "KarthiX Labs" in the table, and around the banner
 krix-os.web.app          "KriX OS" in the table
 -->
