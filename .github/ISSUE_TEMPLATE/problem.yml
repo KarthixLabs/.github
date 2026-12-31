@@ -1,0 +1,29 @@
+name: Something doesn't work
+description: Tell us about a problem
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Everybody can read this. Leave out passwords, keys and private things. Security problems go to karthixlabs@gmail.com.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+      placeholder: "1. Open ..."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: You find it on the About page
+  - type: input
+    id: device
+    attributes:
+      label: Device, system and browser

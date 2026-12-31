@@ -1,0 +1,14 @@
+# Files that computers and editors add by themselves
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea
+.vscode
+*.log
+
+# Keys and private settings never belong into a public repository
+.env
+.env.*
+*.pem
+*.key
+*.age
